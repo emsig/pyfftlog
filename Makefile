@@ -18,7 +18,9 @@ install:
 dev-install:
 	python -m pip install -e .[all]
 
+# One shell per recipe, stopping at the first failing line.
 .ONESHELL:
+.SHELLFLAGS := -ec
 pytest:
 	rm -rf .coverage htmlcov/ .pytest_cache/
 	pytest --cov=pyfftlog --mpl
@@ -34,7 +36,7 @@ html-clean:
 	cd docs && rm -rf examples/* _build/ && make html
 
 preview:
-	xdg-open docs/_build/html/index.html
+	python -c "import pathlib, webbrowser; webbrowser.open(pathlib.Path('docs/_build/html/index.html').resolve().as_uri())"
 
 linkcheck:
 	cd docs && make linkcheck
@@ -45,4 +47,4 @@ clean:
 	rm -rf */__pycache__/ */*/__pycache__/      # python cache
 	rm -rf .coverage htmlcov/ .pytest_cache/    # tests and coverage
 	rm -rf docs/_build/ docs/examples/*         # docs
-	rm docs/sg_execution_times.rst
+	rm -f docs/sg_execution_times.rst
