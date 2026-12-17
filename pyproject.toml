@@ -1,12 +1,14 @@
 [build-system]
-requires = ["setuptools>=64", "setuptools_scm>=8"]
+requires = ["setuptools>=77", "setuptools_scm>=8"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyfftlog"
 description = "Logarithmic Fast Fourier Transform"
 readme = "README.rst"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
+license = "CC0-1.0"
+license-files = ["LICENSE"]
 authors = [
   {name = "The emsig community", email = "info@emsig.xyz"},
 ]
@@ -16,13 +18,9 @@ dependencies = [
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
-    "License :: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
     "Programming Language :: Python",
 ]
 dynamic = ["version"]
-
-[project.license]
-file = "LICENSE"
 
 [project.urls]
 Homepage = "https://pyfftlog.rtfd.io"
@@ -54,7 +52,7 @@ all = [
 ]
 build = [
     "setuptools_scm>=8",
-    "setuptools>=64",
+    "setuptools>=77",
 ]
 
 [tool.setuptools.packages.find]

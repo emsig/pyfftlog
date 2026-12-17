@@ -2,6 +2,26 @@ Changelog
 #########
 
 
+Version 0
+~~~~~~~~~
+
+
+v0.2.x
+""""""
+
+
+v0.2.2 : Maint
+--------------
+
+**2026-12-17**
+
+Maintenance
+
+- Python 3.12 is now the minimum; testing 3.12 to 3.15.
+- Changed license declaration in accordance with PEP 639.
+- Updated docs and CI.
+
+
 v0.2.1 : emsig
 --------------
 
@@ -33,6 +53,10 @@ First packaged release on PyPi and conda-forge. This includes:
 - Link to Zenodo, https://zenodo.org/record/3830366.
 - PEP8 checking and coveralls (https://coveralls.io/github/prisae/pyfftlog).
 - Add the relevant badges to README.
+
+
+v0.1.x
+""""""
 
 
 v0.1.1 : Bugfix uneven values
