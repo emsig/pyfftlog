@@ -45,6 +45,6 @@ clean:
 	python -m pip uninstall pyfftlog -y
 	rm -rf build/ dist/ .eggs/ pyfftlog.egg-info/ pyfftlog/version.py  # build
 	rm -rf */__pycache__/ */*/__pycache__/      # python cache
-	rm -rf .coverage htmlcov/ .pytest_cache/    # tests and coverage
+	rm -rf .coverage .coverage.* coverage.lcov htmlcov/ .pytest_cache/  # tests and coverage
 	rm -rf docs/_build/ docs/examples/*         # docs
 	rm -f docs/sg_execution_times.rst
