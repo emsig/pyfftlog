@@ -42,7 +42,6 @@ docs = [
 tests = [
     "flake8",
     "pytest",
-    "coveralls",
     "pytest_cov",
     "flake8-pyproject",
 ]
